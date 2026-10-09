@@ -48,90 +48,76 @@ function ciniki_wineproduction_settings() {
                 ],[
                     {'id':'order.flags.2.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.2.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.2.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'order.flags.3.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.3.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.3.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'order.flags.4.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.4.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.4.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'order.flags.5.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.5.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.5.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'order.flags.6.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.6.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.6.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'order.flags.7.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.7.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.7.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'order.flags.8.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.8.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.8.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'order.flags.9.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.9.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.9.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'order.flags.10.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.10.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.10.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'order.flags.11.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.11.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.11.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'order.flags.12.name', 'label':'Name', 'type':'text'},
                     {'id':'order.flags.12.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'order.flags.12.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ]],
             },
-            'bottling.flags':{'label':'Appointment Confirmation', 'type':'gridform', 'rows':9, 'cols':2,
+            'bottling.flags':{'label':'Appointment Confirmation', 'type':'gridform', 'rows':8, 'cols':2,
                 'header':['Flag Name','Background','Font'],
-                'rowhistory':'yes', 'fields':[
-                [   {'id':'bottling.flags.0.name', 'label':'Default', 'type':'text'},
-                    {'id':'bottling.flags.0.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'bottling.flags.0.fontcolour', 'label':'Font Colour', 'type':'colour'},
-                ],[
+                'rowhistory':'yes', 'fields':[[
+//                [   {'id':'bottling.flags.0.name', 'label':'Default', 'type':'text'},
+//                    {'id':'bottling.flags.0.colour', 'label':'Background Colour', 'type':'colour'},
+//                ],[
                     {'id':'bottling.flags.1.name', 'label':'Name', 'type':'text'},
                     {'id':'bottling.flags.1.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'bottling.flags.1.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'bottling.flags.2.name', 'label':'Name', 'type':'text'},
                     {'id':'bottling.flags.2.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'bottling.flags.2.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'bottling.flags.3.name', 'label':'Name', 'type':'text'},
                     {'id':'bottling.flags.3.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'bottling.flags.3.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'bottling.flags.4.name', 'label':'Name', 'type':'text'},
                     {'id':'bottling.flags.4.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'bottling.flags.4.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'bottling.flags.5.name', 'label':'Name', 'type':'text'},
                     {'id':'bottling.flags.5.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'bottling.flags.5.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'bottling.flags.6.name', 'label':'Name', 'type':'text'},
                     {'id':'bottling.flags.6.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'bottling.flags.6.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'bottling.flags.7.name', 'label':'Name', 'type':'text'},
                     {'id':'bottling.flags.7.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'bottling.flags.7.fontcolour', 'label':'Font Colour', 'type':'colour'},
                 ],[
                     {'id':'bottling.flags.8.name', 'label':'Name', 'type':'text'},
                     {'id':'bottling.flags.8.colour', 'label':'Background Colour', 'type':'colour'},
-//                    {'id':'bottling.flags.8.fontcolour', 'label':'Font Colour', 'type':'colour'},
+//                ],[
+//                    {'id':'bottling.flags.9.name', 'label':'Name', 'type':'text'},
+//                    {'id':'bottling.flags.9.colour', 'label':'Background Colour', 'type':'colour'},
+//                ],[
+//                    {'id':'bottling.flags.10.name', 'label':'Name', 'type':'text'},
+//                    {'id':'bottling.flags.10.colour', 'label':'Background Colour', 'type':'colour'},
                 ]],
             },
-            'bottling.nocolour.flags':{'label':'Bottling Options', 'type':'gridform', 'rows':8, 'cols':1,
+            'bottling.nocolour.flags':{'label':'Bottling Options', 'type':'gridform', 'rows':9, 'cols':1,
                 'header':['Flag Name','Background','Font'],
                 'rowhistory':'yes', 'fields':[
                 [{'id':'bottling.nocolour.flags.1.name', 'label':'Name', 'type':'text'}],
@@ -142,6 +128,7 @@ function ciniki_wineproduction_settings() {
                 [{'id':'bottling.nocolour.flags.6.name', 'label':'Name', 'type':'text'}],
                 [{'id':'bottling.nocolour.flags.7.name', 'label':'Name', 'type':'text'}],
                 [{'id':'bottling.nocolour.flags.8.name', 'label':'Name', 'type':'text'}],
+                [{'id':'bottling.nocolour.flags.9.name', 'label':'Name', 'type':'text'}],
                 ],
             },
             'bottling.status':{'label':'Bottling Status Options', 'type':'gridform', 'rows':4, 'cols':2,
