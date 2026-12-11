@@ -176,9 +176,9 @@ function ciniki_wineproduction_importPrices(&$ciniki) {
         if( isset($skus[$product['supplier_item_number']]['products']) ) {
             foreach($skus[$product['supplier_item_number']]['products'] as $dbproduct) {
                 $update_args = array();
-                if( $product['name'] != $dbproduct['name'] ) {
-                    $update_args['name'] = $product['name'];
-                }
+//                if( $product['name'] != $dbproduct['name'] ) {
+//                    $update_args['name'] = $product['name'];
+//                }
                 if( $product['list_price'] != $dbproduct['list_price'] ) {
                     $update_args['list_price'] = $product['list_price'];
                 }
