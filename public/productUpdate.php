@@ -37,7 +37,7 @@ function ciniki_wineproduction_productUpdate(&$ciniki) {
         'unit_amount'=>array('required'=>'no', 'blank'=>'yes', 'name'=>'Unit Amount'),
         'unit_discount_amount'=>array('required'=>'no', 'blank'=>'yes', 'name'=>'Discount Amount'),
         'unit_discount_percentage'=>array('required'=>'no', 'blank'=>'yes', 'name'=>'Discount Percent'),
-        'taxtype_id'=>array('required'=>'no', 'blank'=>'no', 'name'=>'Taxes'),
+        'taxtype_id'=>array('required'=>'no', 'blank'=>'yes', 'name'=>'Taxes'),
         'inventory_current_num'=>array('required'=>'no', 'blank'=>'yes', 'name'=>'Inventory'),
         'primary_image_id'=>array('required'=>'no', 'blank'=>'yes', 'name'=>'Primary Image'),
         'synopsis'=>array('required'=>'no', 'blank'=>'yes', 'name'=>'Synopsis'),
