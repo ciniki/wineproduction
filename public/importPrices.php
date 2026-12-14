@@ -117,7 +117,7 @@ function ciniki_wineproduction_importPrices(&$ciniki) {
                 }
                 for($i = 0; $i < count($skucols); $i++) {
                     $sku = $objWorksheet->getCellByColumnAndRow($skucols[$i], $row)->getValue();
-                    if( $sku != null && is_numeric($sku) ) {
+                    if( $sku != null && (is_numeric($sku) || preg_match("/^G[0-9]+$/", $sku)) ) {
                         $name = $objWorksheet->getCellByColumnAndRow($namecols[$i], $row)->getValue();
                         $name = preg_replace("/\\xe2\\x80\\x93/", "-", $name);
 //                        $name = preg_replace("/\\xc3\\xa9/","e", $name);
